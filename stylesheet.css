@@ -1,0 +1,86 @@
+/* ===== Colors & base =====
+   Change the variables below to restyle the whole site. */
+:root {
+  --link: #1772d0;
+  --link-hover: #f09228;
+  --text: #222;
+  --muted: #666;
+  --hl: #ffffd0;       /* background of highlighted papers */
+  --bg: #fff;
+  --rule: #e6e6e6;
+}
+
+html, body { background: var(--bg); color: var(--text); }
+body {
+  margin: 0;
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+}
+a { color: var(--link); text-decoration: none; }
+a:hover, a:focus { color: var(--link-hover); }
+strong { font-weight: 700; }
+p { margin: 0 0 12px; }
+ul { margin: 0; padding-left: 20px; }
+li { margin-bottom: 4px; }
+
+.page { max-width: 820px; margin: 0 auto; padding: 24px 16px 40px; }
+
+/* ===== Intro: bio on the left, round photo on the right ===== */
+.intro { display: flex; gap: 4%; align-items: center; padding: 16px 0 8px; }
+.intro-text { flex: 1 1 63%; }
+.intro-photo { flex: 0 0 33%; max-width: 33%; }
+.intro-photo img {
+  width: 100%; height: auto; display: block; border-radius: 10px;
+}
+.name { text-align: center; font-size: 32px; font-weight: 400; margin: 0 0 14px; }
+.links { text-align: center; margin: 16px 0 0; }
+
+/* ===== Section headings ===== */
+h2 { font-size: 22px; font-weight: 400; margin: 34px 0 10px; }
+
+/* ===== News ===== */
+.news { list-style: none; padding: 0; }
+.news li { display: flex; gap: 14px; }
+.news-date { flex: 0 0 72px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* ===== Publications / projects ===== */
+.pub { display: flex; gap: 20px; padding: 16px 20px; align-items: center; }
+.pub.hl { background: var(--hl); }
+.pub-img { flex: 0 0 160px; }
+.pub-img img, .pub-img video { width: 160px; height: 160px; object-fit: cover; display: block; border-radius: 2px; }
+.pub-text { flex: 1 1 auto; }
+.papertitle { font-weight: 700; }
+.venue { font-style: italic; }
+.pub-desc { margin: 6px 0 0; }
+.note { font-size: 13px; color: var(--muted); }
+
+/* Hover image swap: put the "hover" image in .swap and the default in .base */
+.pub-img .stack { position: relative; width: 160px; height: 160px; }
+.pub-img .stack .swap { position: absolute; inset: 0; opacity: 0; transition: opacity .2s; }
+.pub:hover .stack .swap, .pub.hover-active .stack .swap { opacity: 1; }
+
+/* ===== Education / Experience rows ===== */
+.exp { display: flex; gap: 20px; padding: 10px 20px; align-items: center; }
+.exp-logo { flex: 0 0 160px; display: flex; justify-content: center; align-items: center; height: 64px; }
+.exp-logo img { max-width: 140px; max-height: 56px; width: auto; height: auto; display: block; }
+.exp-text { flex: 1 1 auto; }
+.exp-date { color: var(--muted); }
+
+/* ===== Placeholder marker: delete the class once you fill something in ===== */
+.todo { background: #ffe0e0; color: #b00020; padding: 0 3px; border-radius: 2px; }
+
+/* ===== Footer ===== */
+.footer { text-align: right; font-size: 12px; color: var(--muted); margin-top: 48px; border-top: 1px solid var(--rule); padding-top: 10px; }
+.footer a { color: var(--muted); text-decoration: underline; }
+
+/* ===== Phones ===== */
+@media (max-width: 640px) {
+  .intro { flex-direction: column-reverse; }
+  .intro-photo { max-width: 55%; flex-basis: auto; }
+  .pub { flex-direction: column; align-items: flex-start; padding: 14px 0; }
+  .pub.hl { padding: 14px 12px; }
+  .exp { padding: 10px 0; gap: 14px; }
+  .exp-logo { flex-basis: 90px; height: 48px; }
+  .exp-logo img { max-width: 90px; max-height: 44px; }
+}

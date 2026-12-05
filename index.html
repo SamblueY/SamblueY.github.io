@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Senlan Yao</title>
+  <meta name="author" content="Senlan Yao">
+  <meta name="description" content="Senlan Yao — M.Sc. student in Robotics at ETH Zurich working on humanoid loco-manipulation, dexterous manipulation, and sim-to-real reinforcement learning.">
+  <meta property="og:title" content="Senlan Yao">
+  <meta property="og:description" content="M.Sc. student in Robotics at ETH Zurich. Humanoid loco-manipulation, dexterous manipulation, sim-to-real RL.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sambluey.github.io/">
+  <meta property="og:image" content="https://sambluey.github.io/images/profile.jpg">
+  <link rel="icon" href="images/favicon/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+
+<body>
+<main class="page">
+
+  <!-- ============================================================
+       1. INTRO — name, short bio, contact links, photo
+       ============================================================ -->
+  <section class="intro">
+    <div class="intro-text">
+      <h1 class="name">Senlan Yao</h1>
+      <p>
+        I'm a Master's student in Robotics, Systems and Control at <a href="https://ethz.ch/en.html">ETH Zurich</a>.
+        I'm currently doing my master thesis at the <a href="https://rsl.ethz.ch/">Robotic Systems Lab</a>,
+        advised by <a href="https://rsl.ethz.ch/">Prof. Marco Hutter</a>,
+        working on generalizable whole-body loco-manipulation for humanoid robots.
+      </p>
+      <p>
+        Previously, I worked on dexterous in-hand manipulation with <a href="https://srl.ethz.ch/">Prof. Robert K. Katzschmann</a>
+        at the Soft Robotics Lab. I received my B.Eng. in Robotic Engineering from
+        <a href="https://www.scut.edu.cn/en/">South China University of Technology</a>.
+      </p>
+      <p><strong>I'm applying for PhD and research internship positions starting in Fall 2027.</strong> Feel free to reach out.</p>
+      <p class="links">
+        <a href="mailto:senyao@ethz.ch">Email (ETH)</a> &nbsp;/&nbsp;
+        <a href="mailto:yaosenlan@gmail.com">Email (Gmail)</a> &nbsp;/&nbsp;
+        <a href="data/Senlan_Yao_CV.pdf">CV</a> &nbsp;/&nbsp;
+        <a href="https://www.linkedin.com/in/senlanyao/">LinkedIn</a>
+        <!-- Add later: &nbsp;/&nbsp; <a href="https://scholar.google.com/citations?user=...">Scholar</a> -->
+      </p>
+    </div>
+    <div class="intro-photo">
+      <!-- images/profile.jpg is shown uncropped (any aspect ratio, ~600px wide), with rounded corners. -->
+      <a href="images/profile.jpg"><img src="images/profile.jpg" alt="Photo of Senlan Yao"></a>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       2. RESEARCH / PUBLICATIONS
+       Add class "hl" to a .pub to give it the yellow highlight.
+       ============================================================ -->
+  <h2>Research</h2>
+  <p>
+    My research interests lie in <strong>humanoid loco-manipulation</strong> and <strong>dexterous manipulation</strong>,
+    especially learning from interaction and sim-to-real reinforcement learning.
+    Representative papers are <span style="background:var(--hl)">highlighted</span>.
+  </p>
+
+  <div class="pub hl">
+    <div class="pub-img">
+      <!-- Looping video; the .swap image shows on mouse-over. -->
+      <div class="stack">
+        <video class="base" autoplay muted loop playsinline poster="images/pt_iros2026_poster.jpg">
+          <source src="videos/pt_iros2026_loop.mp4" type="video/mp4">
+        </video>
+        <img class="swap" src="images/pt_iros2026.jpg" alt="ORCA Hand rotating a cube with joint sensors">
+      </div>
+    </div>
+    <div class="pub-text">
+      <a href="https://arxiv.org/abs/2605.21330"><span class="papertitle">Learning Robust Dexterous In-Hand Manipulation from Joint Sensors with Proprioceptive Transformer</span></a><br>
+      <strong>Senlan Yao</strong>, Chenyu Yang, Jaehoon Kim, Aristotelis Sympetheros, <a href="https://srl.ethz.ch/">Robert K. Katzschmann</a><br>
+      <span class="venue">IEEE/RSJ IROS</span>, 2026<br>
+      <a href="https://arxiv.org/abs/2605.21330">arXiv</a> /
+      <a href="https://arxiv.org/pdf/2605.21330">PDF</a> /
+      <a href="videos/pt_iros2026.mp4">video</a>
+      <p class="pub-desc">Using only joint sensing, a Transformer student distilled from a privileged RL teacher rotates a cube in-hand 3.1&times; faster than a proprioceptive baseline on the real ORCA Hand, with no vision and zero drops.</p>
+    </div>
+  </div>
+
+  <div class="pub">
+    <div class="pub-img"><img src="images/fcc_rss2027.jpg" alt="Feedback completion certificates: robot trajectories under different histories"></div>
+    <div class="pub-text">
+      <a href="https://arxiv.org/abs/2611.29525"><span class="papertitle">Feedback Completion Certificates for Repeated Dwell Tasks with Time Windows</span></a><br>
+      Jiaxun Sun, Yuqi Yang, <strong>Senlan Yao</strong>, Hengyu Xue, Hongming Fu, Zhimu Zhou<br>
+      <span class="venue">Under review at RSS</span>, 2027<br>
+      <a href="https://arxiv.org/abs/2611.29525">arXiv</a>
+    </div>
+  </div>
+
+  <div class="pub">
+    <div class="pub-img"><img src="images/icsp2022_model.svg" alt="SEAIQRDF compartmental epidemic model"></div>
+    <div class="pub-text">
+      <a href="https://doi.org/10.1109/ICSP54964.2022.9778410"><span class="papertitle">Assessment on the Anti-Epidemic Measures: Mathematical Model Establishment for COVID-19 Epidemic and Application of Recurrent Neural Network</span></a><br>
+      <strong>Senlan Yao</strong><br>
+      <span class="venue">IEEE ICSP</span>, 2022<br>
+      <a href="https://doi.org/10.1109/ICSP54964.2022.9778410">paper</a>
+    </div>
+  </div>
+
+  <!-- Copy this block for each new paper:
+  <div class="pub">
+    <div class="pub-img"><img src="images/NEW_PAPER.jpg" alt="..."></div>
+    <div class="pub-text">
+      <a href="LINK"><span class="papertitle">Paper Title</span></a><br>
+      Author A<sup>*</sup>, <strong>Senlan Yao</strong><sup>*</sup>, Author C<br>
+      <span class="venue">Conference / Journal</span>, 2027<br>
+      <a href="#">arXiv</a> / <a href="#">project page</a> / <a href="#">code</a><br>
+      <span class="note"><sup>*</sup>Equal contribution</span>
+    </div>
+  </div>
+  -->
+
+  <!-- ============================================================
+       3. ONGOING PROJECTS
+       ============================================================ -->
+  <h2>Ongoing Projects</h2>
+  <div class="pub">
+    <div class="pub-img">
+      <video autoplay muted loop playsinline poster="images/thesis_poster.jpg">
+        <source src="videos/thesis_cover_loop.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="pub-text">
+      <span class="papertitle">Generalizable Humanoid Loco-Manipulation</span><br>
+      Master thesis, Robotic Systems Lab, ETH Zurich · advised by <a href="https://rsl.ethz.ch/">Prof. Marco Hutter</a><br>
+      <span class="venue">In progress</span>, 2026
+      <p class="pub-desc">Learning a single whole-body policy for a humanoid with dexterous hands to pick up diverse objects from the floor.</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       3b. PROJECTS — each thumbnail is a looping video.
+       Put videos in videos/ (MP4, H.264, ideally < 10 MB, ~10 s loop).
+       poster = still image shown before the video loads.
+       ============================================================ -->
+  <h2>Projects</h2>
+  <div class="pub">
+    <div class="pub-img">
+      <video autoplay muted loop playsinline poster="images/trebuchet_poster.jpg">
+        <source src="videos/trebuchet_loop.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="pub-text">
+      <span class="papertitle">Design and Manufacture of a Remote-Controlled Ball-Shooting Robot</span><br>
+      Course project, South China University of Technology · with Prof. Kai Wu<br>
+      <span class="venue">1st place out of 20 teams</span>, 2022<br>
+      <a href="videos/trebuchet.mp4">video</a>
+      <p class="pub-desc">A Bluetooth-controlled Mecanum-wheel robot that reloads balls with a servo-driven ferris wheel, shoots ping-pong balls with friction wheels, and launches tennis balls with a spring-loaded catapult arm. I worked on the control programming.</p>
+    </div>
+  </div>
+
+  <div class="pub">
+    <div class="pub-img">
+      <video autoplay muted loop playsinline poster="images/pov_led_poster.jpg">
+        <source src="videos/pov_led_loop.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="pub-text">
+      <span class="papertitle">Rotating Persistence-of-Vision LED Display</span><br>
+      Embedded systems project, South China University of Technology<br>
+      <span class="venue">2023</span><br>
+      <a href="videos/pov_led.mp4">video</a>
+      <p class="pub-desc">A spinning arm of RGB LEDs driven by a microcontroller. A Hall sensor marks each revolution; the firmware times the rotation, splits it into angular slices, and updates the LED colors slice by slice, so persistence of vision fuses them into full-color circular images and animations.</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       4. EDUCATION — logo files go in images/logos/
+       ============================================================ -->
+  <h2>Education</h2>
+  <div class="exp">
+    <div class="exp-logo"><a href="https://ethz.ch/en.html"><img src="images/logos/eth.svg" alt="ETH Zurich logo"></a></div>
+    <div class="exp-text">
+      <a href="https://ethz.ch/en.html"><span class="papertitle">ETH Zurich</span></a><br>
+      <em>M.Sc. in Robotics, Systems and Control</em><br>
+      <span class="exp-date">2024.09 – Present</span>
+    </div>
+  </div>
+  <div class="exp">
+    <div class="exp-logo"><a href="https://www.scut.edu.cn/en/"><img src="images/logos/scut.png" alt="SCUT logo"></a></div>
+    <div class="exp-text">
+      <a href="https://www.scut.edu.cn/en/"><span class="papertitle">South China University of Technology</span></a><br>
+      <em>B.Eng. in Robotic Engineering</em> · Rank 1/48<br>
+      <span class="exp-date">2020.09 – 2024.06</span>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       5. EXPERIENCE
+       ============================================================ -->
+  <h2>Experience</h2>
+  <div class="exp">
+    <div class="exp-logo"><a href="https://rsl.ethz.ch/"><img src="images/logos/rsl.png" alt="RSL logo"></a></div>
+    <div class="exp-text">
+      <a href="https://rsl.ethz.ch/"><span class="papertitle">Robotic Systems Lab, ETH Zurich</span></a><br>
+      <em>Master Thesis</em><br>
+      Advisor: <a href="https://rsl.ethz.ch/">Prof. Marco Hutter</a><br>
+      <span class="exp-date">2026.04 – Present</span>
+    </div>
+  </div>
+  <div class="exp">
+    <div class="exp-logo"><a href="https://srl.ethz.ch/"><img src="images/logos/srl.svg" alt="SRL logo"></a></div>
+    <div class="exp-text">
+      <a href="https://srl.ethz.ch/"><span class="papertitle">Soft Robotics Lab, ETH Zurich</span></a><br>
+      <em>Semester Project</em><br>
+      Advisor: <a href="https://srl.ethz.ch/">Prof. Robert K. Katzschmann</a>, Chenyu Yang<br>
+      <span class="exp-date">2025.09 – 2026.03</span>
+    </div>
+  </div>
+  <div class="exp">
+    <div class="exp-logo"><a href="https://kego.store/"><img src="images/logos/kego.webp" alt="Kego logo"></a></div>
+    <div class="exp-text">
+      <a href="https://kego.store/"><span class="papertitle">Kego Ltd, Hong Kong</span></a><br>
+      <em>Co-founder &amp; CTO</em><br>
+      Sensing, biomechanical modelling, and AI coaching for a postpartum pelvic floor trainer<br>
+      Website: <a href="https://kego.store/">kego.store</a><br>
+      <span class="exp-date">2024.09 – Present</span>
+    </div>
+  </div>
+  <div class="exp">
+    <div class="exp-logo"><a href="https://uci.edu/"><img src="images/logos/uci.svg" alt="UC Irvine logo"></a></div>
+    <div class="exp-text">
+      <a href="https://uci.edu/"><span class="papertitle">University of California, Irvine (UCInspire Program)</span></a><br>
+      <em>Research Intern</em> · Neural network pruning and fairness<br>
+      Advisor: Prof. Yanning Shen<br>
+      <span class="exp-date">2023.06 – 2023.09</span>
+    </div>
+  </div>
+  <div class="exp">
+    <div class="exp-logo"><a href="https://www.scut.edu.cn/en/"><img src="images/logos/scut.png" alt="SCUT logo"></a></div>
+    <div class="exp-text">
+      <a href="https://www.scut.edu.cn/en/"><span class="papertitle">South China University of Technology</span></a><br>
+      <em>Undergraduate Research</em> · V-SLAM indoor navigation; motion planning for the ABB IRB-1600 arm<br>
+      Advisors: Prof. Kai Wu, Prof. Shaofeng Lu<br>
+      <span class="exp-date">2021.09 – 2024.05</span>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       6. HONORS AND AWARDS
+       ============================================================ -->
+  <h2>Honors and Awards</h2>
+  <ul>
+    <li>2022: 1st Place (out of 20 teams), Robot Design Competition, SCUT</li>
+    <li>2021: First-Class Scholarship (top 2%), South China University of Technology</li>
+    <li>2021: First Prize (Guangdong Division), China Undergraduate Mathematical Contest in Modeling (CUMCM)</li>
+  </ul>
+
+  <!-- ============================================================
+       7. PATENTS
+       ============================================================ -->
+  <h2>Patents</h2>
+  <ul>
+    <li>Jintang Yang, <strong>Senlan Yao</strong>, Kai Wu, Pengfei Mai. <em>Indoor Autonomous Navigation Method, Device, Equipment and Medium Based on V-SLAM.</em> Chinese invention patent application CN202211525667, filed 2022.12.</li>
+  </ul>
+
+  <!-- ============================================================
+       Optional sections — uncomment to use
+  <h2>Academic Service</h2>
+  <ul>
+    <li><strong>Conference Reviewer:</strong> ICRA, IROS</li>
+  </ul>
+
+  <h2>Miscellaneous</h2>
+  <p>A few lines about your hobbies.</p>
+       ============================================================ -->
+
+  <p class="footer">
+    Last updated: 2026.12 · Website design adapted from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.
+  </p>
+</main>
+
+<script>
+  // Tap to toggle the hover image on touch screens.
+  document.querySelectorAll('.pub .stack').forEach(function (s) {
+    s.addEventListener('click', function () { s.closest('.pub').classList.toggle('hover-active'); });
+  });
+</script>
+</body>
+</html>
